@@ -1,5 +1,4 @@
-- SOURCE-CODE EDITOR: [_VISUAL STUDIO 2022_][![VS](https://img.shields.io/badge/-C%23-5C2D91?logo=visual-studio&logoColor=purple)]
-(https://visualstudio.microsoft.com/es/vs/)
+- SOURCE-CODE EDITOR:[![VS](https://img.shields.io/badge/-C%23-5C2D91?logo=visual-studio&logoColor=purple)](https://visualstudio.microsoft.com/es/vs/)
 - VERSION CONTROL SYSTEM: [_Git_](https://git-scm.com)
 - VERSION CONTROL PLATFORM: [_GitHub_](https://github.com)
 - LANGUAGE: [![C#](https://img.shields.io/badge/-C%23-5C2D91?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
