@@ -1,4 +1,4 @@
-- SOURCE-CODE EDITOR: [![VS](https://img.shields.io/badge/-Visual_Studio-purple?logo=visual-studio&logoColor=white)](https://git-scm.com)
+- SOURCE-CODE EDITOR: [![VS](https://img.shields.io/badge/-Visual_Studio-purple?logo=visual-studio&logoColor=white)](https://visualstudio.microsoft.com/es/vs/)
 - VERSION CONTROL SYSTEM: [![Git](https://img.shields.io/badge/-Git-grey?logo=git&logoColor=white)](https://git-scm.com)
 - VERSION CONTROL PLATFORM: [![Github](https://img.shields.io/badge/-Github-black?logo=github&logoColor=white)](https://github.com)
 - DEVELOPMENT LANGUAGE: [![C#](https://img.shields.io/badge/-C%23-5C2D91?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
