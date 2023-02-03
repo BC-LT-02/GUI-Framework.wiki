@@ -14,5 +14,13 @@ This Test Plan will be updated as the framework is developed, so that progress c
 Todo.ly is a web application that helps users to manage and prioritize their personal or work-related tasks. It allows users to create and maintain a list of tasks, create projects, set due dates, assign priorities, and track progress. The purpose of the application is to provide a simple and convenient way to organize tasks and ensure that nothing important is forgotten or left undone. It can be used for personal productivity or for managing team projects, and can be accessed from various devices such as desktop computers, laptops, or smartphones.
 
 ## Scope
+The scope of this testing effort covers the following areas of Todo.ly:
+
+User authentication and authorization
+User settings modification
+Task creation, modification and deletion
+Task categorization and prioritization
+Task sortering and filtering
+Project creation, modification and deletion
 
 ## Testing Strategy
