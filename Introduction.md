@@ -16,11 +16,12 @@ Todo.ly is a web application that helps users to manage and prioritize their per
 ## Scope
 The scope of this testing effort covers the following areas of Todo.ly:
 
-User authentication and authorization
-User settings modification
-Task creation, modification and deletion
-Task categorization and prioritization
-Task sortering and filtering
-Project creation, modification and deletion
+- User authentication and authorization
+- User settings modification
+- Task creation, modification and deletion
+- Task categorization and prioritization
+- Task sortering and filtering
+- Project creation, modification and deletion
 
 ## Testing Strategy
+The testing approach for this project will be a combination of manual and automated testing. The manual testing will focus on exploratory testing, while the automated testing will focus on functional testing.
