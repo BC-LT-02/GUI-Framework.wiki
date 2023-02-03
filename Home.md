@@ -5,7 +5,7 @@ TODO.LY AUTOMATION FRAMEWORK
 
 ## Contents
 1. [Introduction](https://github.com/BC-LT-02/GUI-Framework/wiki/Introduction)
-2. Assumptions/Dependencies
+2. [Assumptions/Dependencies]
 3. Test Requirements
 4. Test Tools
 5. Resource Requirements
