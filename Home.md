@@ -9,5 +9,5 @@
 4. [Technologies and Test Tools](https://github.com/BC-LT-02/GUI-Framework/wiki/4.-Technologies-and-Test-Tools)
 5. [Resource Requirements](https://github.com/BC-LT-02/GUI-Framework/wiki/5.-Resource-Requirements)
 6. [Test Schedule](https://github.com/BC-LT-02/GUI-Framework/wiki/6.-Test-Schedule)
-7. [Risks/Mitigation](https://github.com/BC-LT-02/GUI-Framework/wiki/7.-Risks-Mitigation)
+7. [Risks](https://github.com/BC-LT-02/GUI-Framework/wiki/7.-Risks)
 8. [Metrics](https://github.com/BC-LT-02/GUI-Framework/wiki/8.-Metrics)
