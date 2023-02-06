@@ -4,7 +4,7 @@
 
 ## Contents
 1. [Introduction](https://github.com/BC-LT-02/GUI-Framework/wiki/1.-Introduction)
-2. [Assumptions/Dependencies](https://github.com/BC-LT-02/GUI-Framework/wiki/2.-Assumptions-Dependencies)
+2. [Assumptions/Dependencies](https://github.com/BC-LT-02/GUI-Framework/wiki/2.-Assumptions-and-Dependencies)
 3. [Test Requirements](https://github.com/BC-LT-02/GUI-Framework/wiki/3.-Test-Requirements)
 4. [Technologies and Test Tools](https://github.com/BC-LT-02/GUI-Framework/wiki/4.-Technologies-and-Test-Tools)
 5. [Resource Requirements](https://github.com/BC-LT-02/GUI-Framework/wiki/5.-Resource-Requirements)
